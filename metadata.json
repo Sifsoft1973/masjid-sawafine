@@ -1,0 +1,6 @@
+{
+  "name": "مواقيت الصوافين — منبه الصلاة",
+  "description": "برنامج منبه ومواقيت الصلاة الخمسة لمنطقة الصوافين، بلدية أم الجليل، دائرة عزيز، ولاية المدية بواجهة إسلامية جذابة وخمسة ثيمات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
